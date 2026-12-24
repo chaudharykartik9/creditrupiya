@@ -1,9 +1,0 @@
----
-import PageHead from '../components/PageHead.astro';
-import Related from '../components/Related.astro';
-import Base from '../layouts/Base.astro';
----
-<Base title="Page Not Found" description="We could not find that page on the Credit Rupya website." noindex>
-  <PageHead title="We can't find that page" text="The link may be old, or the address may have a typing mistake."><p class="mt-7"><a class="btn btn-primary" href="/">Go to the homepage</a></p></PageHead>
-  <Related links={[['Credit cards', '/credit-cards', 'Compare fees and benefits.'], ['Loans', '/loans', 'Personal, home and business loans.'], ['Contact us', '/contact', 'Call or email our team.']]} />
-</Base>

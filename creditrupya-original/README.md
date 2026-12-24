@@ -2,10 +2,14 @@
 
 Copied on 24 December 2026. The files in `site/` are plain HTML, CSS and JavaScript, with no build step.
 
+Run these in the main project folder:
+
 ```sh
-npx wrangler dev       # view it locally
-npx wrangler deploy    # publish it to Cloudflare
+npm install    # first time only
+npm run dev    # opens the site at http://localhost:8805
 ```
+
+To publish it to Cloudflare, run `npx wrangler deploy` in this folder.
 
 Differences from the live site:
 
