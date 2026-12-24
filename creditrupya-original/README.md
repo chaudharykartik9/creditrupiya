@@ -24,3 +24,5 @@ Differences from the live site:
 - Images below the first screen load lazily, and the banners load just before they are needed.
 - The header menu and the review dots grow under the mouse, like the Mac Dock. The sizes and reach are at the top of `site/assets/js/cust/header-dock.js`.
 - The client reviews move on every 4 seconds and loop. Moving the mouse along the dots shows each dot's review. The timing is under "Testimonial Slider" in `site/assets/js/main.js`.
+
+Every push to `main` publishes `site/` to GitHub Pages (`.github/workflows/pages.yml`). Links in the pages have no leading `/`, so they also work under `/creditrupiya/`. Keep new links the same way.

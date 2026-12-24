@@ -46,7 +46,7 @@ $(document).ready(function () {
 
 function getWebSiteInfo() {
     $.ajax({
-        url: "/assets/data/site-info.json",
+        url: "assets/data/site-info.json",
         type: "GET",
         success: function (res) {
             baseData = res;
