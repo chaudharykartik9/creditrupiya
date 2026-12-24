@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Is Credit Rupya a bank?",
+    "answer": "No. We help you compare cards and loans. The bank or NBFC reviews your application and makes the decision.",
+    "status": "draft"
+  },
+  {
+    "question": "Do I pay Credit Rupya anything?",
+    "answer": "[CONFIRM: state whether the service is free for customers.]",
+    "status": "needs your answer"
+  },
+  {
+    "question": "Who can apply for a credit card?",
+    "answer": "Most banks look at your age, income and credit score. Many cards ask for an age of 21 to 60 and a score of 700 or more, but each bank sets its own rules.",
+    "status": "draft"
+  },
+  {
+    "question": "Which documents will I need?",
+    "answer": "Usually PAN, Aadhaar or another government ID, and income proof. Share them only with the bank, on its own website or app.",
+    "status": "draft"
+  },
+  {
+    "question": "Will applying affect my credit score?",
+    "answer": "It can. The bank may check your credit report, which can lower your score slightly for a while. Avoid sending several applications at once.",
+    "status": "draft"
+  },
+  {
+    "question": "How long does a card take to arrive?",
+    "answer": "Often 7 to 10 working days after approval. The bank will confirm the exact time.",
+    "status": "draft"
+  },
+  {
+    "question": "Can I get a card with no credit history?",
+    "answer": "Some cards are backed by a fixed deposit and do not need a credit history. Check the bank terms before applying.",
+    "status": "draft"
+  },
+  {
+    "question": "Will you ask for my OTP, PIN or CVV?",
+    "answer": "Never. Do not share these with anyone, including someone who says they are calling from Credit Rupya.",
+    "status": "draft - confirm your team follows this"
+  }
+]

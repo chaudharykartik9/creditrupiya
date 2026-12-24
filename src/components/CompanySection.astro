@@ -1,0 +1,41 @@
+---
+import { homepage } from '../lib/data';
+import Icon from './Icon.astro';
+const { heading, text, products, roles } = homepage.company;
+---
+<section class="section border-t border-line">
+  <div class="wrap">
+    <div class="grid gap-4 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
+      <h2>{heading}</h2>
+      <p class="max-w-2xl text-lg text-muted">{text}</p>
+    </div>
+
+    <ul class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {products.map((p) => (
+        <li class="card relative flex gap-4 hover:border-primary sm:flex-col sm:p-6">
+          <span class="flex size-12 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-primary"><Icon name={p.icon} /></span>
+          <div>
+            <h3><a class="after:absolute after:inset-0 after:rounded-xl hover:text-primary" href={p.href}>{p.title}</a></h3>
+            <p class="mt-1.5 text-muted">{p.text}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+
+    <div class="mt-6 rounded-xl bg-navy p-6 text-on-dark sm:p-10">
+      <h3 class="text-xl text-white sm:text-2xl">{roles.heading}</h3>
+      <p class="mt-2">{roles.text}</p>
+      <div class="mt-8 grid gap-8 md:grid-cols-2 md:gap-14">
+        {roles.groups.map((g) => (
+          <div>
+            <h4 class="border-b border-white/20 pb-3 font-semibold text-white">{g.title}</h4>
+            <ul class="mt-4 space-y-3">
+              {g.items.map((item) => <li class="flex gap-3"><span class="mt-0.5 text-white"><Icon name="check" /></span>{item}</li>)}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p class="mt-8 flex gap-3 border-t border-white/20 pt-6 text-white"><span class="mt-0.5"><Icon name="lock" /></span><span class="max-w-3xl">{roles.safety}</span></p>
+    </div>
+  </div>
+</section>

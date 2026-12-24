@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>404 - Page Not Found</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            background-color: #f8f9fa;
+        }
+
+        .error-container {
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 80px;
+            font-weight: bold;
+            color: #dc3545;
+        }
+
+        p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        .home-btn {
+            margin-top: 20px;
+            font-size: 18px;
+            padding: 12px 25px;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+
+            .home-btn:hover {
+                background-color: #dc3545;
+                color: white;
+                transform: scale(1.05);
+            }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <i class="fas fa-exclamation-triangle fa-4x text-danger"></i>
+        <h1>404</h1>
+        <p>Oops! The page you're looking for doesn't exist.</p>
+        <a href="/" class="btn btn-primary home-btn">Go Home</a>
+    </div>
+</body>
+</html>

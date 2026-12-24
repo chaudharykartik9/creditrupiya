@@ -1,0 +1,26 @@
+---
+import Draft from '../../components/Draft.astro';
+import PageHead from '../../components/PageHead.astro';
+import Placeholder from '../../components/Placeholder.astro';
+import Related from '../../components/Related.astro';
+import Base from '../../layouts/Base.astro';
+import { formatDate, getPosts } from '../../lib/posts';
+const posts = await getPosts();
+---
+<Base title="Blog" description="Plain guides to credit cards, loans and credit scores from Credit Rupya." crumbLabel="Blog" noindex={posts.length === 0}>
+  <PageHead title="Credit card and loan guides" />
+  {posts.length > 0 ? (
+    <section class="wrap pb-16" aria-label="Articles">
+      <ul class="max-w-3xl divide-y divide-line border-y border-line">
+        {posts.map(({ id, data }) => (
+          <li class="py-6">
+            <h2 class="text-lg sm:text-xl"><a class="hover:text-primary hover:underline" href={`/blog/${id}`}>{data.title}</a><Draft show={!data.approved} /></h2>
+            {data.description && <p class="mt-2 text-muted">{data.description}</p>}
+            {data.publishedOn && <p class="mt-2 text-sm text-muted"><time datetime={data.publishedOn.toISOString().slice(0, 10)}>{formatDate(data.publishedOn)}</time></p>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ) : <Placeholder heading="Our guides are being reviewed" text="We will publish articles here once they have been checked. Until then, talk to our team if you have a question." />}
+  <Related links={[['Common questions', '/faq', 'Short answers before you apply.'], ['Credit cards', '/credit-cards', 'Compare fees and benefits.'], ['EMI calculator', '/emi-calculator', 'Estimate your monthly payment.']]} />
+</Base>

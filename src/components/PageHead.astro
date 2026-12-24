@@ -1,0 +1,9 @@
+---
+interface Props { title: string; text?: string }
+const { title, text } = Astro.props;
+---
+<div class="wrap pt-6 pb-10 sm:pt-10 sm:pb-12">
+  <h1 class="max-w-3xl">{title}<slot name="badge" /></h1>
+  {text && <p class="mt-4 max-w-2xl text-lg text-muted">{text}</p>}
+  <slot />
+</div>

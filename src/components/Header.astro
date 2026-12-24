@@ -1,0 +1,33 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/images/logo/logo-horizontal-black.png';
+import { site } from '../lib/data';
+import Icon from './Icon.astro';
+const path = Astro.url.pathname.replace(/\.html$/, '');
+const current = (href: string) => (path === href ? 'page' : path.startsWith(`${href}/`) ? 'true' : undefined);
+---
+<header class="relative z-20 border-b border-line bg-page">
+  <div class="wrap flex min-h-16 items-center justify-between gap-4">
+    <a href="/" class="py-3"><Image src={logo} alt={`${site.brand} home`} width={342} height={54} loading="eager" class="h-[27px] w-[171px]" /></a>
+    <nav aria-label="Main" class="hidden lg:block">
+      <ul class="flex items-center gap-1">
+        {site.navigation.map((item) => (
+          <li><a href={item.href} aria-current={current(item.href)} class="inline-flex min-h-11 items-center rounded px-3 hover:text-primary aria-[current]:font-semibold aria-[current]:text-primary">{item.label}</a></li>
+        ))}
+        <li class="ml-3"><a href={site.phone.href} class="inline-flex min-h-11 items-center gap-2 font-semibold hover:text-primary"><Icon name="phone" />{site.phone.display}</a></li>
+      </ul>
+    </nav>
+    <details class="lg:hidden">
+      <summary class="-mr-2 inline-flex min-h-11 items-center gap-2 px-2 font-semibold">
+        <span class="when-closed"><Icon name="menu" /></span><span class="when-open"><Icon name="close" /></span>Menu
+      </summary>
+      <nav aria-label="Main" class="absolute inset-x-0 top-full border-y border-line bg-page shadow-lg">
+        <ul class="wrap divide-y divide-line py-2">
+          {site.navigation.map((item) => (
+            <li><a href={item.href} aria-current={current(item.href)} class="flex min-h-12 items-center aria-[current]:font-semibold aria-[current]:text-primary">{item.label}</a></li>
+          ))}
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>

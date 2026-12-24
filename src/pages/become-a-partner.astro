@@ -1,0 +1,11 @@
+---
+import PageHead from '../components/PageHead.astro';
+import Placeholder from '../components/Placeholder.astro';
+import Related from '../components/Related.astro';
+import Base from '../layouts/Base.astro';
+---
+<Base title="Become a Partner" description="Interested in working with Credit Rupya? Call or email our team to talk about a partnership." crumbLabel="Become a Partner" noindex>
+  <PageHead title="Become a partner" />
+  <Placeholder heading="Partner details are being prepared" text="If you would like to work with Credit Rupya, call or email us and we will talk it through." />
+  <Related links={[['About us', '/about', 'Who we are and what we do.'], ['Contact us', '/contact', 'Phone, email and office address.'], ['Common questions', '/faq', 'How Credit Rupya works.']]} />
+</Base>

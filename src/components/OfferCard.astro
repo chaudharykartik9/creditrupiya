@@ -1,0 +1,28 @@
+---
+import type { Card } from '../lib/data';
+import ApplyArea from './ApplyArea.astro';
+import Draft from './Draft.astro';
+interface Props { card: Card; level?: 2 | 3 }
+const { card, level = 3 } = Astro.props;
+const Heading = `h${level}` as 'h2' | 'h3';
+const rows = [
+  ['Joining fee', card.joiningFee],
+  ['Annual fee', card.annualFee],
+  ['Fee waiver', card.annualFeeWaiver ?? 'None listed'],
+];
+---
+<li class="flex flex-col card sm:p-6" data-filters={card.filters.join('|')}>
+  <p class="text-sm text-muted">{card.bankName}<Draft show={card.isDraft} /></p>
+  <Heading class="mt-1 text-lg">{card.name}</Heading>
+  <p class="mt-2"><span class="tag">Best for: {card.bestFor}</span></p>
+  <dl class="mt-4 border-t border-line">
+    {rows.map(([label, value]) => (
+      <div class="grid grid-cols-[6.5rem_1fr] gap-3 border-b border-line py-2.5">
+        <dt class="text-muted">{label}</dt><dd class="font-semibold">{value}</dd>
+      </div>
+    ))}
+  </dl>
+  {card.needsFixedDeposit && <p class="mt-4 border-l-4 border-warning bg-warning-soft px-3 py-2 font-semibold text-warning">You need a fixed deposit to get this card.</p>}
+  <ul class="mt-4 mb-6 list-disc space-y-1.5 pl-5 marker:text-primary">{card.benefits.map((b) => <li>{b}</li>)}</ul>
+  <div class="mt-auto"><ApplyArea {...card} /></div>
+</li>

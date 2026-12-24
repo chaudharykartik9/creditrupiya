@@ -1,0 +1,148 @@
+{
+  "generalApplyUrl": "https://www.idfcfirstbank.com/credit-card/ntb-diy/apply?utm_source=Partner&utm_medium=CREDITRUPYA&utm_campaign=CREDITRUPYA",
+  "generalApplyLinkCheck": "NOT VERIFIED - bank site blocked the automated check; click to test",
+  "cards": [
+    {
+      "id": "first-earn",
+      "bank": "idfc-first-bank",
+      "name": "FIRST EA₹N Credit Card",
+      "bestFor": "UPI cashback",
+      "joiningFee": "₹0 (offer; normally ₹499 + GST)",
+      "annualFee": "₹499 + GST",
+      "annualFeeWaiver": "Annual spends of ₹1 lakh or more",
+      "benefits": [
+        "1% cashback on UPI spends through the IDFC FIRST Bank app",
+        "0.5% cashback on other spends",
+        "Backed by a fixed deposit from ₹5,000"
+      ],
+      "applyUrl": "https://www.idfcfirstbank.com/credit-card/ntb-diy/cashback-card-standalone?utm_source=Partner&utm_medium=CREDITRUPYA&utm_campaign=CREDITRUPYA_Earn",
+      "applyLinkCheck": "opened on 2026-12-24",
+      "detailsSource": "https://www.idfcfirst.bank.in/credit-card/ntb-diy/cashback-card-standalone",
+      "checkedOn": "2026-12-24",
+      "readyToPublish": false,
+      "note": "Needs a fixed deposit. The current site labels this button \"Improve Cibil\"; use \"Apply\" instead."
+    },
+    {
+      "id": "first-wow",
+      "bank": "idfc-first-bank",
+      "name": "FIRST WOW! Credit Card",
+      "bestFor": "New to credit",
+      "joiningFee": "₹0",
+      "annualFee": "₹0",
+      "annualFeeWaiver": "Lifetime free",
+      "benefits": [
+        "Zero forex markup",
+        "No income proof or credit history needed",
+        "Backed by a fixed deposit"
+      ],
+      "applyUrl": "https://www.idfcfirstbank.com/credit-card/ntb-diy/secure-card-standalone?utm_source=Partner&utm_medium=CREDITRUPYA&utm_campaign=CREDITRUPYA_S_Sec",
+      "applyLinkCheck": "opened on 2026-12-24",
+      "detailsSource": "https://www.idfcfirst.bank.in/credit-card/wow",
+      "checkedOn": "2026-12-24",
+      "readyToPublish": false,
+      "note": "Needs a fixed deposit. Do not promise a CIBIL improvement."
+    },
+    {
+      "id": "first-swyp",
+      "bank": "idfc-first-bank",
+      "name": "FIRST SWYP Credit Card",
+      "bestFor": "EMI and young spenders",
+      "joiningFee": "₹499 + GST",
+      "annualFee": "₹499 + GST (from 2nd year)",
+      "annualFeeWaiver": null,
+      "benefits": [
+        "₹500 voucher on ₹5,000 spend within 30 days",
+        "Travel and shopping partner discounts",
+        "Railway lounge visits, subject to monthly spend"
+      ],
+      "applyUrl": "https://www.idfcfirstbank.com/credit-card/ntb-diy/apply?cardType=FSWM&utm_source=Partner&utm_medium=CREDITRUPYA&utm_campaign=CREDITRUPYA_SWYP",
+      "applyLinkCheck": "NOT VERIFIED - bank site blocked the automated check; click to test",
+      "detailsSource": "https://www.idfcfirst.bank.in/credit-card/swyp-emi-credit-card",
+      "checkedOn": "2026-12-24",
+      "readyToPublish": false,
+      "note": "Card matched from the campaign name SWYP."
+    },
+    {
+      "id": "first-power-plus",
+      "bank": "idfc-first-bank",
+      "name": "FIRST Power+ Credit Card (HPCL)",
+      "bestFor": "Fuel",
+      "joiningFee": "₹499 + GST",
+      "annualFee": "₹499 (from 2nd year)",
+      "annualFeeWaiver": "Annual spends of ₹1,50,000 or more",
+      "benefits": [
+        "Up to 6.5% savings on HPCL fuel",
+        "5% rewards on grocery and utility",
+        "One domestic lounge visit a quarter, subject to monthly spend"
+      ],
+      "applyUrl": "https://www.idfcfirstbank.com/credit-card/ntb-diy/apply?cardType=RPLP&utm_source=Partner&utm_medium=CREDITRUPYA&utm_campaign=CREDITRUPYA_HPCL",
+      "applyLinkCheck": "NOT VERIFIED - bank site blocked the automated check; click to test",
+      "detailsSource": "https://www.idfcfirst.bank.in/credit-card/hpcl-power-fuel-credit-card",
+      "checkedOn": "2026-12-24",
+      "readyToPublish": false,
+      "note": "CONFIRM THE CARD: link code is RPLP / HPCL. It could be FIRST Power (₹199 fee, up to 5% fuel savings) instead of Power+."
+    },
+    {
+      "id": "ashva",
+      "bank": "idfc-first-bank",
+      "name": "Ashva Metal Credit Card",
+      "bestFor": "Premium travel",
+      "joiningFee": "₹2,999 + GST (non-refundable)",
+      "annualFee": "₹2,999 + GST (from 2nd year)",
+      "annualFeeWaiver": null,
+      "benefits": [
+        "4 domestic and 2 international lounge visits a quarter, subject to monthly spend",
+        "2,500 reward points on joining fee payment"
+      ],
+      "applyUrl": "https://www.idfcfirstbank.com/credit-card/ntb-diy/ashva-upgrade?utm_source=Partner&utm_medium=CREDITRUPYA&utm_campaign=CREDITRUPYA_Ashva",
+      "applyLinkCheck": "NOT VERIFIED - bank site blocked the automated check; click to test",
+      "detailsSource": "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/ashva",
+      "checkedOn": "2026-12-24",
+      "readyToPublish": false,
+      "note": "Forex markup left out on purpose: the product page says 0%, a bank FAQ says 1%. Confirm first. Link says \"upgrade\", so check that new customers can use it."
+    },
+    {
+      "id": "mayura",
+      "bank": "idfc-first-bank",
+      "name": "Mayura Metal Credit Card",
+      "bestFor": "International travel",
+      "joiningFee": "₹5,999 + GST (non-refundable)",
+      "annualFee": "₹5,999 + GST (from 2nd year)",
+      "annualFeeWaiver": null,
+      "benefits": [
+        "Zero forex markup",
+        "4 domestic and 4 international lounge visits a quarter, subject to monthly spend",
+        "Up to 12,000 reward points on joining fee payment"
+      ],
+      "applyUrl": "https://www.idfcfirstbank.com/credit-card/ntb-diy/mayura-upgrade?utm_source=Partner&utm_medium=CREDITRUPYA&utm_campaign=CREDITRUPYA_Mayura",
+      "applyLinkCheck": "NOT VERIFIED - bank site blocked the automated check; click to test",
+      "detailsSource": "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/mayura",
+      "checkedOn": "2026-12-24",
+      "readyToPublish": false,
+      "note": "Link says \"upgrade\", so check that new customers can use it."
+    }
+  ],
+  "loans": [
+    {
+      "id": "personal-loan",
+      "name": "Personal Loan",
+      "applyUrl": null,
+      "bank": null,
+      "note": "No loan offer or link exists on the current site"
+    },
+    {
+      "id": "home-loan",
+      "name": "Home Loan",
+      "applyUrl": null,
+      "bank": null,
+      "note": "No loan offer or link exists on the current site"
+    },
+    {
+      "id": "business-loan",
+      "name": "Business Loan",
+      "applyUrl": null,
+      "bank": null,
+      "note": "No loan offer or link exists on the current site"
+    }
+  ]
+}

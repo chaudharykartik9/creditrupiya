@@ -1,0 +1,31 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import { banks, homepage, stats } from '../lib/data';
+import Draft from './Draft.astro';
+const files = import.meta.glob<{ default: ImageMetadata }>('/src/assets/images/banks/*');
+const logos = await Promise.all(banks.map(async (b) => {
+  const load = files[b.logo];
+  if (!load) throw new Error(`banks.json: logo not found: ${b.logo}`);
+  return { ...b, src: (await load()).default };
+}));
+---
+{(logos.length > 0 || stats.length > 0) && (
+  <section class="border-y border-line py-10" aria-label="Banks and numbers">
+    <div class="wrap space-y-8">
+      {logos.length > 0 && (
+        <div>
+          <h2 class="text-lg sm:text-xl">{homepage.banksHeading}<Draft show={logos.some((l) => l.isDraft)} /></h2>
+          <ul class="mt-5 grid grid-cols-3 items-center gap-x-6 gap-y-6 sm:grid-cols-4 lg:grid-cols-6">
+            {logos.map((l) => <li><Image src={l.src} alt={l.name} width={240} height={Math.round((240 * l.src.height) / l.src.width)} loading="lazy" class="h-10 w-full max-w-30 object-contain object-left" /></li>)}
+          </ul>
+        </div>
+      )}
+      {stats.length > 0 && (
+        <ul class="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+          {stats.map((s) => <li class="border-l-2 border-primary pl-3 font-semibold">{s.value}<Draft show={s.isDraft} /></li>)}
+        </ul>
+      )}
+    </div>
+  </section>
+)}

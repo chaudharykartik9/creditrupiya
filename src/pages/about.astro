@@ -1,0 +1,29 @@
+---
+import Awards from '../components/Awards.astro';
+import Draft from '../components/Draft.astro';
+import PageHead from '../components/PageHead.astro';
+import Related from '../components/Related.astro';
+import Base from '../layouts/Base.astro';
+import { about, awards, homepage } from '../lib/data';
+import { organization } from '../lib/schema';
+---
+<Base title="About Us" description="Credit Rupya helps people compare credit cards and loans, then apply on the bank's own website. Meet the founders." crumbLabel="About" jsonLd={[organization]}>
+  <PageHead title="About Credit Rupya" text={about.intro}>
+    <p class="mt-4 max-w-2xl">We are not a bank or lender. You apply on the bank's own website, and the bank or NBFC makes the decision.</p>
+  </PageHead>
+  {about.history.length > 0 && (
+    <section class="wrap pb-14"><h2>Our story</h2><div class="mt-4 max-w-2xl space-y-3">{about.history.map((p) => <p>{p.text}<Draft show={p.isDraft} /></p>)}</div></section>
+  )}
+  {about.founders.length > 0 && (
+    <section class="section bg-surface">
+      <div class="wrap">
+        <h2>Founders</h2>
+        <ul class="mt-8 grid gap-8 md:grid-cols-2">
+          {about.founders.map((f) => <li class="border-t-2 border-ink pt-4"><h3>{f.name}<Draft show={f.isDraft} /></h3><p class="text-muted">{f.role}</p>{f.bio && <p class="mt-3">{f.bio}</p>}</li>)}
+        </ul>
+      </div>
+    </section>
+  )}
+  {awards.length > 0 && <section class="section"><div class="wrap"><h2 class="mb-8">{homepage.awardsHeading}</h2><Awards /></div></section>}
+  <Related links={[['Credit cards', '/credit-cards', 'Compare fees and benefits.'], ['Contact us', '/contact', 'Call or email our team.'], ['Become a partner', '/become-a-partner', 'Talk to us about working together.']]} />
+</Base>

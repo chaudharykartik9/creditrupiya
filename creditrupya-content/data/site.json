@@ -1,0 +1,63 @@
+{
+  "brand": "Credit Rupya",
+  "domain": "https://www.creditrupya.com",
+  "legalName": "Square Ring Enterprises Private Limited",
+  "legalNameNote": "Current footer says \"Square Ring Enterprise Pvt. Ltd.\" (no final s). Company directories say \"Enterprises\". Match the incorporation certificate.",
+  "cin": "U82990UP2024PTC205742",
+  "incorporated": "2024-07-02",
+  "founders": [
+    "Harpal Singh",
+    "Ambar Gupta"
+  ],
+  "phone": {
+    "display": "+91 95404 41523",
+    "href": "tel:+919540441523"
+  },
+  "email": {
+    "display": "CustomerCare@creditrupya.com",
+    "href": "mailto:CustomerCare@creditrupya.com"
+  },
+  "whatsapp": null,
+  "address": {
+    "line1": "2nd Floor, A-43/A, Patel Nagar",
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "pin": "201001"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/CreditRupya",
+    "instagram": "https://www.instagram.com/credit.rupya/",
+    "x": "https://x.com/thecreditrupya"
+  },
+  "grievanceOfficer": null,
+  "services": [
+    "Credit Cards",
+    "Personal Loan",
+    "Home Loan",
+    "Business Loan"
+  ],
+  "navigation": [
+    {
+      "label": "Credit Cards",
+      "href": "/credit-cards"
+    },
+    {
+      "label": "Loans",
+      "href": "/loans"
+    },
+    {
+      "label": "EMI Calculator",
+      "href": "/emi-calculator"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "footerDisclaimer": "Credit Rupya is not a bank or lender. Approval, interest rates and fees are decided by the bank or NBFC. We may earn a commission when you apply through our links.",
+  "footerDisclaimerStatus": "DRAFT - lawyer to review; confirm the commission statement"
+}

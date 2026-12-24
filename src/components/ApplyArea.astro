@@ -1,0 +1,8 @@
+---
+import Icon from './Icon.astro';
+interface Props { applyUrl: string; name: string; bankName: string; checkedOn: string }
+const { applyUrl, name, bankName, checkedOn } = Astro.props;
+const date = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(checkedOn));
+---
+<a class="btn btn-primary w-full" href={applyUrl} target="_blank" rel="sponsored noopener">Apply<span class="sr-only"> for {name} on the {bankName} website (opens in a new tab)</span><Icon name="external" /></a>
+<p class="mt-3 text-sm text-muted">Details checked on <time datetime={checkedOn}>{date}</time>. Confirm final terms with the bank.</p>

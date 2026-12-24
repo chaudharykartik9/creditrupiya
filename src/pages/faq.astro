@@ -1,0 +1,16 @@
+---
+import ContactButtons from '../components/ContactButtons.astro';
+import FaqList from '../components/FaqList.astro';
+import PageHead from '../components/PageHead.astro';
+import Placeholder from '../components/Placeholder.astro';
+import Related from '../components/Related.astro';
+import Base from '../layouts/Base.astro';
+import { faqs } from '../lib/data';
+---
+<Base title="Common Questions" description="Answers about applying for a credit card, the documents you need, your credit score and how Credit Rupya works." crumbLabel="FAQ" noindex={faqs.length === 0}>
+  <PageHead title="Common questions" />
+  {faqs.length > 0
+    ? <div class="wrap pb-16"><div class="max-w-3xl"><FaqList /><h2 class="mt-12 text-xl sm:text-2xl">Still have a question?</h2><div class="mt-5"><ContactButtons /></div></div></div>
+    : <Placeholder heading="Answers are being prepared" text="Talk to our team if you have a question." />}
+  <Related links={[['Credit cards', '/credit-cards', 'Compare fees and benefits.'], ['Loans', '/loans', 'Personal, home and business loans.'], ['EMI calculator', '/emi-calculator', 'Estimate your monthly payment.']]} />
+</Base>

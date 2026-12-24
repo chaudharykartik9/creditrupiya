@@ -1,0 +1,73 @@
+[
+  {
+    "id": "customers",
+    "claims": [
+      {
+        "value": "Over 5 lakh customers",
+        "source": "creditrupya.com/AboutUs"
+      },
+      {
+        "value": "More than 1 lakh customers since 2016",
+        "source": "LinkedIn company page"
+      }
+    ],
+    "approvedValue": null,
+    "problem": "The two public figures conflict"
+  },
+  {
+    "id": "started",
+    "claims": [
+      {
+        "value": "2017",
+        "source": "creditrupya.com/AboutUs"
+      },
+      {
+        "value": "2016",
+        "source": "LinkedIn company page"
+      },
+      {
+        "value": "Company incorporated 2 July 2024",
+        "source": "Company directories"
+      }
+    ],
+    "approvedValue": null,
+    "problem": "Different start dates"
+  },
+  {
+    "id": "financial-services-since",
+    "claims": [
+      {
+        "value": "November 2018",
+        "source": "creditrupya.com/AboutUs"
+      }
+    ],
+    "approvedValue": null,
+    "problem": "Confirm"
+  },
+  {
+    "id": "offices",
+    "claims": [
+      {
+        "value": "6 office locations",
+        "source": "creditrupya.com/AboutUs"
+      }
+    ],
+    "approvedValue": null,
+    "problem": "Only one address is published"
+  },
+  {
+    "id": "partners",
+    "claims": [
+      {
+        "value": "11 logos",
+        "source": "creditrupya.com homepage"
+      },
+      {
+        "value": "10+ banks and NBFCs",
+        "source": "LinkedIn company page"
+      }
+    ],
+    "approvedValue": null,
+    "problem": "Count only current, authorised partners"
+  }
+]
